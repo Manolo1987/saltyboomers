@@ -1,27 +1,27 @@
 {
  "schema": 3,
- "updated_at": "2026-11-28T22:14:08+00:00",
+ "updated_at": "2026-11-28T22:18:10+00:00",
  "match_count": 30,
  "pending_matches": 0,
  "players": {
   "theunc666": {
-   "elo": 1930,
+   "elo": 1909,
    "level": 9
   },
   "amaseling": {
-   "elo": 1114,
+   "elo": 1094,
    "level": 5
   },
   "-neon666": {
-   "elo": 2201,
+   "elo": 2192,
    "level": 10
   },
   "kokolorez": {
-   "elo": 1781,
+   "elo": 1764,
    "level": 9
   },
   "Shpooople": {
-   "elo": 1517,
+   "elo": 1501,
    "level": 7
   }
  },
