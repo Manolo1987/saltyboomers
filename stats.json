@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "updated_at": "2026-11-29T13:24:09+00:00",
+ "updated_at": "2026-11-29T15:11:09+00:00",
  "match_count": 30,
  "pending_matches": 0,
  "players": {
@@ -7598,8 +7598,8 @@
     "kd": 1.0,
     "hs_pct": 43.0,
     "mvp": 3,
-    "elo": null,
-    "level": null
+    "elo": 2372,
+    "level": 10
    },
    {
     "nick": "RCK91",
@@ -7610,8 +7610,8 @@
     "kd": 0.94,
     "hs_pct": 28.0,
     "mvp": 4,
-    "elo": null,
-    "level": null
+    "elo": 1731,
+    "level": 8
    },
    {
     "nick": "verqod",
@@ -7634,8 +7634,8 @@
     "kd": 2.15,
     "hs_pct": 50.0,
     "mvp": 6,
-    "elo": null,
-    "level": null
+    "elo": 1868,
+    "level": 9
    },
    {
     "nick": "-Talex-",
@@ -7658,8 +7658,8 @@
     "kd": 0.93,
     "hs_pct": 36.0,
     "mvp": 5,
-    "elo": null,
-    "level": null
+    "elo": 1474,
+    "level": 7
    },
    {
     "nick": "Four20Jedi",
