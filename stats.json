@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "updated_at": "2026-12-04T22:32:08+00:00",
+ "updated_at": "2026-12-04T22:33:09+00:00",
  "match_count": 30,
  "pending_matches": 0,
  "players": {
@@ -9,15 +9,15 @@
    "level": 9
   },
   "amaseling": {
-   "elo": 1033,
+   "elo": 1014,
    "level": 4
   },
   "-neon666": {
-   "elo": 2134,
+   "elo": 2125,
    "level": 10
   },
   "kokolorez": {
-   "elo": 1722,
+   "elo": 1705,
    "level": 8
   },
   "Shpooople": {
