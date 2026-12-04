@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "updated_at": "2026-12-04T07:28:07+00:00",
+ "updated_at": "2026-12-04T15:35:16+00:00",
  "match_count": 30,
  "pending_matches": 0,
  "players": {
@@ -7597,8 +7597,8 @@
     "kd": 0.93,
     "hs_pct": 30.0,
     "mvp": 3,
-    "elo": null,
-    "level": null
+    "elo": 1998,
+    "level": 9
    },
    {
     "nick": "baimuu",
@@ -7621,8 +7621,8 @@
     "kd": 0.96,
     "hs_pct": 44.0,
     "mvp": 3,
-    "elo": null,
-    "level": null
+    "elo": 1958,
+    "level": 9
    }
   ]
  }
