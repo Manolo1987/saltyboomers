@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "updated_at": "2026-12-09T05:20:07+00:00",
+ "updated_at": "2026-12-09T15:38:07+00:00",
  "match_count": 30,
  "pending_matches": 0,
  "players": {
@@ -7441,8 +7441,8 @@
     "kd": 1.44,
     "hs_pct": 50.0,
     "mvp": 4,
-    "elo": null,
-    "level": null
+    "elo": 1716,
+    "level": 8
    },
    {
     "nick": "adkozera",
