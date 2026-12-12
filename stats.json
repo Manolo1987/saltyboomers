@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "updated_at": "2026-12-12T08:54:10+00:00",
+ "updated_at": "2026-12-12T15:40:08+00:00",
  "match_count": 30,
  "pending_matches": 0,
  "players": {
@@ -7172,8 +7172,8 @@
     "kd": 1.36,
     "hs_pct": 63.0,
     "mvp": 5,
-    "elo": null,
-    "level": null
+    "elo": 1771,
+    "level": 9
    },
    {
     "nick": "sl33p3r",
@@ -7232,8 +7232,8 @@
     "kd": 1.12,
     "hs_pct": 59.0,
     "mvp": 2,
-    "elo": null,
-    "level": null
+    "elo": 1892,
+    "level": 9
    },
    {
     "nick": "dids_machine",
