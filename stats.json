@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "updated_at": "2026-12-13T13:59:07+00:00",
+ "updated_at": "2026-12-13T15:40:11+00:00",
  "match_count": 30,
  "pending_matches": 0,
  "players": {
@@ -7062,8 +7062,8 @@
     "kd": 1.5,
     "hs_pct": 56.0,
     "mvp": 5,
-    "elo": null,
-    "level": null
+    "elo": 1838,
+    "level": 9
    },
    {
     "nick": "Madafasakra",
@@ -7074,8 +7074,8 @@
     "kd": 1.52,
     "hs_pct": 44.0,
     "mvp": 3,
-    "elo": null,
-    "level": null
+    "elo": 1852,
+    "level": 9
    },
    {
     "nick": "10_yo_talent",
