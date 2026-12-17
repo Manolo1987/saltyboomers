@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "updated_at": "2026-12-17T19:50:10+00:00",
+ "updated_at": "2026-12-17T20:57:07+00:00",
  "match_count": 30,
  "pending_matches": 0,
  "players": {
@@ -26,6 +26,183 @@
   }
  },
  "matches": [
+  {
+   "match_id": "1-448018d9-1cc6-4899-95cb-5914e891e601",
+   "started_at": 1797537634,
+   "finished_at": 1797541004,
+   "map": "de_nuke",
+   "rounds": 30,
+   "score": [
+    16,
+    14
+   ],
+   "win": true,
+   "competition": "Europe 5v5 Queue",
+   "v": 2,
+   "players": {
+    "kokolorez": {
+     "ADR": 65.8,
+     "Match Entry Rate": 0.17,
+     "Utility Success Rate per Match": 0.2,
+     "Utility Damage": 52,
+     "Damage": 1975,
+     "Utility Usage per Round": 0.33,
+     "Pistol Kills": 4,
+     "Match 1v2 Win Rate": 0,
+     "Kills": 16,
+     "Double Kills": 1,
+     "Triple Kills": 1,
+     "Utility Successes": 2,
+     "1v2Wins": 0,
+     "Flash Count": 4,
+     "First Kills": 3,
+     "Deaths": 21,
+     "Flashes per Round in a Match": 0.13,
+     "Sniper Kill Rate per Match": 0.38,
+     "Penta Kills": 0,
+     "Match Entry Success Rate": 0.6,
+     "Flash Success Rate per Match": 0.5,
+     "Assists": 6,
+     "Sniper Kill Rate per Round": 0.2,
+     "Enemies Flashed": 2,
+     "Clutch Kills": 2,
+     "Knife Kills": 0,
+     "Entry Count": 5,
+     "1v1Wins": 0,
+     "Utility Count": 10,
+     "Entry Wins": 3,
+     "K/R Ratio": 0.53,
+     "Utility Enemies": 2,
+     "Quadro Kills": 1,
+     "Sniper Kills": 6,
+     "1v1Count": 0,
+     "Flash Successes": 2,
+     "Match 1v1 Win Rate": 0,
+     "Headshots": 9,
+     "Zeus Kills": 0,
+     "Headshots %": 56,
+     "MVPs": 5,
+     "Utility Damage Success Rate per Match": 5.2,
+     "K/D Ratio": 0.76,
+     "Enemies Flashed per Round in a Match": 0.07,
+     "Utility Damage per Round in a Match": 1.73,
+     "1v2Count": 1,
+     "Result": 1
+    },
+    "-neon666": {
+     "Entry Wins": 1,
+     "Utility Usage per Round": 0.4,
+     "Result": 1,
+     "1v1Wins": 1,
+     "K/D Ratio": 1.33,
+     "MVPs": 4,
+     "Triple Kills": 2,
+     "Utility Damage Success Rate per Match": 9.17,
+     "Utility Success Rate per Match": 0.25,
+     "Quadro Kills": 0,
+     "Headshots %": 29,
+     "Match 1v2 Win Rate": 0,
+     "Clutch Kills": 1,
+     "Zeus Kills": 0,
+     "1v2Count": 0,
+     "Entry Count": 3,
+     "First Kills": 1,
+     "Flashes per Round in a Match": 0.5,
+     "Knife Kills": 0,
+     "Enemies Flashed per Round in a Match": 0.27,
+     "1v2Wins": 0,
+     "Deaths": 18,
+     "Enemies Flashed": 8,
+     "Assists": 10,
+     "Match Entry Success Rate": 0.33,
+     "Headshots": 7,
+     "Flash Success Rate per Match": 0.47,
+     "Utility Damage per Round in a Match": 3.67,
+     "Utility Damage": 110,
+     "Flash Count": 15,
+     "Sniper Kills": 3,
+     "ADR": 81.8,
+     "Penta Kills": 0,
+     "Sniper Kill Rate per Round": 0.1,
+     "Match Entry Rate": 0.1,
+     "K/R Ratio": 0.8,
+     "Utility Successes": 3,
+     "Damage": 2454,
+     "Utility Count": 12,
+     "1v1Count": 1,
+     "Kills": 24,
+     "Utility Enemies": 3,
+     "Double Kills": 3,
+     "Sniper Kill Rate per Match": 0.12,
+     "Match 1v1 Win Rate": 1,
+     "Pistol Kills": 1,
+     "Flash Successes": 7
+    }
+   },
+   "enemies": {
+    "Sn0wyX": {
+     "pid": "8c90851d-b835-4d9b-8a47-4ee34eb37ded",
+     "Kills": 24,
+     "Assists": 4,
+     "Deaths": 19,
+     "K/D Ratio": 1.26,
+     "ADR": 79,
+     "Headshots %": 42,
+     "MVPs": 4
+    },
+    "makavelidd": {
+     "pid": "16577876-66d2-40f1-827f-27ffce45f2dd",
+     "Kills": 28,
+     "Assists": 11,
+     "Deaths": 22,
+     "K/D Ratio": 1.27,
+     "ADR": 97.7,
+     "Headshots %": 64,
+     "MVPs": 5
+    },
+    "stvnn": {
+     "pid": "0e21dd79-4732-441a-8c54-8b9e88765bca",
+     "Kills": 21,
+     "Assists": 4,
+     "Deaths": 22,
+     "K/D Ratio": 0.95,
+     "ADR": 82.7,
+     "Headshots %": 52,
+     "MVPs": 0
+    },
+    "grozniivan": {
+     "pid": "94120485-e295-4f88-8e04-3b0ca031b29a",
+     "Kills": 14,
+     "Assists": 9,
+     "Deaths": 25,
+     "K/D Ratio": 0.56,
+     "ADR": 61.3,
+     "Headshots %": 64,
+     "MVPs": 2
+    },
+    "nikolaOFF-": {
+     "pid": "3f4562eb-23aa-4e0b-8fa3-2ce60614f4b5",
+     "Kills": 17,
+     "Assists": 6,
+     "Deaths": 20,
+     "K/D Ratio": 0.85,
+     "ADR": 48,
+     "Headshots %": 53,
+     "MVPs": 3
+    }
+   },
+   "swing": {
+    "fh": [
+     6,
+     6
+    ],
+    "sh": [
+     6,
+     6
+    ],
+    "mom": 0
+   }
+  },
   {
    "match_id": "1-9148f1b9-ada8-4ec2-984b-cab3c0d0546d",
    "started_at": 1797535603,
@@ -6432,285 +6609,10 @@
     ],
     "mom": -2
    }
-  },
-  {
-   "match_id": "1-d731eb0a-8b14-41a8-806c-26d5c5c8f896",
-   "started_at": 1795725367,
-   "finished_at": 1795728349,
-   "map": "de_anubis",
-   "rounds": 24,
-   "score": [
-    13,
-    11
-   ],
-   "win": true,
-   "competition": "Europe 5v5 Queue",
-   "v": 2,
-   "players": {
-    "theunc666": {
-     "Utility Usage per Round": 0.75,
-     "Utility Successes": 6,
-     "Quadro Kills": 0,
-     "Triple Kills": 1,
-     "First Kills": 2,
-     "K/D Ratio": 1.21,
-     "Deaths": 14,
-     "Headshots %": 24,
-     "Kills": 17,
-     "Flash Count": 26,
-     "Utility Damage Success Rate per Match": 10.17,
-     "Sniper Kill Rate per Match": 0.06,
-     "ADR": 77.3,
-     "Enemies Flashed per Round in a Match": 0.46,
-     "Result": 1,
-     "Zeus Kills": 0,
-     "1v1Wins": 0,
-     "1v1Count": 2,
-     "Flashes per Round in a Match": 1.08,
-     "Pistol Kills": 0,
-     "Entry Wins": 2,
-     "Utility Damage per Round in a Match": 7.62,
-     "Sniper Kill Rate per Round": 0.04,
-     "Headshots": 4,
-     "Utility Damage": 183,
-     "Enemies Flashed": 11,
-     "Damage": 1856,
-     "Penta Kills": 0,
-     "Clutch Kills": 3,
-     "Knife Kills": 0,
-     "MVPs": 0,
-     "Match Entry Rate": 0.25,
-     "Sniper Kills": 1,
-     "Flash Successes": 9,
-     "Utility Success Rate per Match": 0.33,
-     "Utility Enemies": 9,
-     "Assists": 5,
-     "Match 1v1 Win Rate": 0,
-     "Flash Success Rate per Match": 0.35,
-     "Match 1v2 Win Rate": 0,
-     "1v2Wins": 0,
-     "Utility Count": 18,
-     "Double Kills": 0,
-     "1v2Count": 1,
-     "Match Entry Success Rate": 0.33,
-     "K/R Ratio": 0.71,
-     "Entry Count": 6
-    },
-    "kokolorez": {
-     "First Kills": 2,
-     "K/R Ratio": 0.75,
-     "Zeus Kills": 0,
-     "Utility Count": 13,
-     "Triple Kills": 0,
-     "Utility Damage Success Rate per Match": 8.15,
-     "Knife Kills": 0,
-     "Sniper Kill Rate per Match": 0.06,
-     "Utility Usage per Round": 0.54,
-     "Clutch Kills": 2,
-     "Entry Count": 4,
-     "Flash Successes": 5,
-     "Utility Damage per Round in a Match": 4.42,
-     "Assists": 9,
-     "Utility Success Rate per Match": 0.15,
-     "1v1Count": 2,
-     "Kills": 18,
-     "Enemies Flashed": 8,
-     "Utility Damage": 106,
-     "Quadro Kills": 1,
-     "Utility Enemies": 5,
-     "Sniper Kill Rate per Round": 0.04,
-     "Pistol Kills": 4,
-     "1v1Wins": 0,
-     "MVPs": 3,
-     "Match Entry Rate": 0.17,
-     "Penta Kills": 0,
-     "Damage": 2108,
-     "Entry Wins": 2,
-     "Match 1v1 Win Rate": 0,
-     "Headshots %": 50,
-     "1v2Count": 1,
-     "Sniper Kills": 1,
-     "Enemies Flashed per Round in a Match": 0.33,
-     "Headshots": 9,
-     "Flash Count": 10,
-     "Flash Success Rate per Match": 0.5,
-     "Flashes per Round in a Match": 0.42,
-     "ADR": 87.8,
-     "Match 1v2 Win Rate": 1,
-     "1v2Wins": 1,
-     "Deaths": 19,
-     "Result": 1,
-     "K/D Ratio": 0.95,
-     "Double Kills": 4,
-     "Match Entry Success Rate": 0.5,
-     "Utility Successes": 2
-    },
-    "-neon666": {
-     "Utility Damage per Round in a Match": 0,
-     "Zeus Kills": 0,
-     "Pistol Kills": 3,
-     "1v1Wins": 0,
-     "Result": 1,
-     "Match 1v2 Win Rate": 0,
-     "1v1Count": 1,
-     "K/D Ratio": 1.44,
-     "Utility Success Rate per Match": 0,
-     "K/R Ratio": 1.08,
-     "Triple Kills": 1,
-     "1v2Wins": 0,
-     "Headshots": 11,
-     "Entry Count": 4,
-     "Sniper Kill Rate per Round": 0.12,
-     "Enemies Flashed": 4,
-     "Entry Wins": 2,
-     "Assists": 9,
-     "Deaths": 18,
-     "Kills": 26,
-     "Utility Count": 6,
-     "Flash Count": 18,
-     "Flash Successes": 4,
-     "Headshots %": 42,
-     "Double Kills": 3,
-     "Utility Damage Success Rate per Match": 0,
-     "Utility Damage": 0,
-     "First Kills": 2,
-     "Utility Successes": 0,
-     "Sniper Kills": 3,
-     "Penta Kills": 0,
-     "Flash Success Rate per Match": 0.22,
-     "Clutch Kills": 2,
-     "Match 1v1 Win Rate": 0,
-     "1v2Count": 0,
-     "Enemies Flashed per Round in a Match": 0.17,
-     "Damage": 2866,
-     "ADR": 119.4,
-     "Sniper Kill Rate per Match": 0.12,
-     "MVPs": 5,
-     "Match Entry Success Rate": 0.5,
-     "Match Entry Rate": 0.17,
-     "Utility Enemies": 0,
-     "Quadro Kills": 2,
-     "Flashes per Round in a Match": 0.75,
-     "Knife Kills": 0,
-     "Utility Usage per Round": 0.25
-    },
-    "amaseling": {
-     "Sniper Kill Rate per Round": 0,
-     "Utility Damage": 46,
-     "Knife Kills": 0,
-     "Damage": 905,
-     "Utility Damage Success Rate per Match": 3.83,
-     "Headshots": 4,
-     "Clutch Kills": 0,
-     "First Kills": 2,
-     "Pistol Kills": 0,
-     "Result": 1,
-     "Flash Success Rate per Match": 0.33,
-     "Kills": 6,
-     "Assists": 3,
-     "Match 1v1 Win Rate": 0,
-     "Utility Damage per Round in a Match": 1.92,
-     "Utility Enemies": 3,
-     "Enemies Flashed per Round in a Match": 0.25,
-     "1v1Wins": 0,
-     "Deaths": 20,
-     "Sniper Kills": 0,
-     "Enemies Flashed": 6,
-     "Match 1v2 Win Rate": 0,
-     "Flash Count": 12,
-     "Triple Kills": 0,
-     "1v2Count": 0,
-     "ADR": 37.7,
-     "Match Entry Success Rate": 0.33,
-     "Utility Success Rate per Match": 0.25,
-     "Penta Kills": 0,
-     "Match Entry Rate": 0.25,
-     "Entry Wins": 2,
-     "Entry Count": 6,
-     "Utility Usage per Round": 0.5,
-     "Double Kills": 1,
-     "Sniper Kill Rate per Match": 0,
-     "Flash Successes": 4,
-     "Utility Count": 12,
-     "Quadro Kills": 0,
-     "1v1Count": 0,
-     "1v2Wins": 0,
-     "MVPs": 1,
-     "Flashes per Round in a Match": 0.5,
-     "K/R Ratio": 0.25,
-     "Zeus Kills": 0,
-     "Utility Successes": 3,
-     "Headshots %": 67,
-     "K/D Ratio": 0.3
-    }
-   },
-   "enemies": {
-    "niquess": {
-     "pid": "4d1a8250-482f-443d-9f05-ed6358dbe753",
-     "Kills": 18,
-     "Assists": 7,
-     "Deaths": 16,
-     "K/D Ratio": 1.12,
-     "ADR": 86.5,
-     "Headshots %": 28,
-     "MVPs": 4
-    },
-    "CinayetHarun": {
-     "pid": "0c704018-1561-413e-b722-55122fbf3a98",
-     "Kills": 15,
-     "Assists": 6,
-     "Deaths": 20,
-     "K/D Ratio": 0.75,
-     "ADR": 74,
-     "Headshots %": 47,
-     "MVPs": 2
-    },
-    "iPryzi": {
-     "pid": "8a8f796a-04c5-4f7a-ae1a-cdb9bdf2c706",
-     "Kills": 18,
-     "Assists": 5,
-     "Deaths": 16,
-     "K/D Ratio": 1.12,
-     "ADR": 72.2,
-     "Headshots %": 33,
-     "MVPs": 4
-    },
-    "Sozdinler": {
-     "pid": "326f53f6-932c-4ee0-b649-7644f3cce449",
-     "Kills": 22,
-     "Assists": 7,
-     "Deaths": 21,
-     "K/D Ratio": 1.05,
-     "ADR": 98,
-     "Headshots %": 36,
-     "MVPs": 1
-    },
-    "Demarcusx": {
-     "pid": "ba10334a-502e-4e88-b0d6-da1cc44af9f5",
-     "Kills": 13,
-     "Assists": 7,
-     "Deaths": 22,
-     "K/D Ratio": 0.59,
-     "ADR": 72.7,
-     "Headshots %": 69,
-     "MVPs": 0
-    }
-   },
-   "swing": {
-    "fh": [
-     3,
-     9
-    ],
-    "sh": [
-     10,
-     2
-    ],
-    "mom": 14
-   }
   }
  ],
  "bento": {
-  "headshot_pct": 50.4,
+  "headshot_pct": 50.6,
   "trade_kills": null,
   "eco_winrate": null,
   "pistol_winrate": null
@@ -6718,7 +6620,7 @@
  "highlights": {
   "best_map": {
    "map": "de_nuke",
-   "winrate": 66.7
+   "winrate": 75.0
   },
   "worst_map": {
    "map": "de_mirage",
@@ -6729,6 +6631,10 @@
  "adv": {
   "clutch": {
    "maps": {
+    "de_nuke": {
+     "count": 12,
+     "wins": 2
+    },
     "de_dust2": {
      "count": 41,
      "wins": 10
@@ -6749,23 +6655,19 @@
      "count": 10,
      "wins": 4
     },
-    "de_nuke": {
-     "count": 10,
-     "wins": 1
-    },
     "de_anubis": {
-     "count": 26,
-     "wins": 3
+     "count": 19,
+     "wins": 2
     }
    },
    "players": {
+    "kokolorez": {
+     "count": 22,
+     "wins": 3
+    },
     "-neon666": {
      "count": 62,
-     "wins": 18
-    },
-    "kokolorez": {
-     "count": 24,
-     "wins": 4
+     "wins": 19
     },
     "amaseling": {
      "count": 15,
@@ -6776,13 +6678,23 @@
      "wins": 5
     },
     "theunc666": {
-     "count": 15,
+     "count": 12,
      "wins": 2
     }
    }
   },
   "pistol": {
    "maps": {
+    "de_nuke": {
+     "total": 29,
+     "by": {
+      "kokolorez": 11,
+      "-neon666": 7,
+      "Shpooople": 8,
+      "theunc666": 2,
+      "amaseling": 1
+     }
+    },
     "de_dust2": {
      "total": 87,
      "by": {
@@ -6828,29 +6740,19 @@
       "amaseling": 1
      }
     },
-    "de_nuke": {
-     "total": 24,
-     "by": {
-      "-neon666": 6,
-      "kokolorez": 7,
-      "Shpooople": 8,
-      "theunc666": 2,
-      "amaseling": 1
-     }
-    },
     "de_anubis": {
-     "total": 45,
+     "total": 38,
      "by": {
-      "kokolorez": 14,
-      "-neon666": 22,
+      "kokolorez": 10,
+      "-neon666": 19,
       "amaseling": 8,
       "theunc666": 1
      }
     }
    },
    "players": {
-    "-neon666": 84,
     "kokolorez": 75,
+    "-neon666": 82,
     "amaseling": 19,
     "Shpooople": 23,
     "theunc666": 24
@@ -6858,6 +6760,12 @@
   },
   "swing": {
    "maps": {
+    "de_nuke": {
+     "matches": 4,
+     "mom_avg": -0.8,
+     "comebacks": 0,
+     "collapses": 0
+    },
     "de_dust2": {
      "matches": 9,
      "mom_avg": 0.3,
@@ -6888,21 +6796,15 @@
      "comebacks": 0,
      "collapses": 0
     },
-    "de_nuke": {
-     "matches": 3,
-     "mom_avg": -1.0,
-     "comebacks": 0,
-     "collapses": 0
-    },
     "de_anubis": {
-     "matches": 8,
-     "mom_avg": 0.6,
-     "comebacks": 1,
+     "matches": 7,
+     "mom_avg": -1.3,
+     "comebacks": 0,
      "collapses": 1
     }
    },
-   "mom_avg": -0.1,
-   "comebacks": 3,
+   "mom_avg": -0.6,
+   "comebacks": 2,
    "collapses": 2
   },
   "nemeses": [
