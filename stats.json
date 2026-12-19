@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "updated_at": "2026-12-19T13:27:07+00:00",
+ "updated_at": "2026-12-19T15:43:09+00:00",
  "match_count": 30,
  "pending_matches": 0,
  "players": {
@@ -6851,8 +6851,8 @@
     "kd": 1.33,
     "hs_pct": 46.0,
     "mvp": 0,
-    "elo": null,
-    "level": null
+    "elo": 1837,
+    "level": 9
    }
   ]
  }
